@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.row {
+    padding: 5px;
+    background-color: black;
+}
+
+.baby {
+    background-color: #f4b400;
+    color: black;
+    padding: 100px 150px;
+    font-weight: bold;
+    text-align: center;
+    display: inline-block;
+    margin-left: 5300px;
+    margin-bottom: 20px;
+}
+
+.mame {
+    font-size: 80px;
+}
+
+.logo {
+    height: 200px;
+    width: 200px;
+}
+
+.oder {
+    height: 40px;
+    width: 50px;
+}
+
+.vivo {
+    background-color: rgb(47, 46, 46);
+    padding: 30px;
+}
+
+li {
+    font-size: 60px;
+}
+
+a {
+    text-decoration: none;
+    list-style-type: none;
+    color: white;
+}
+
+.pet {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style-type: none;
+}
+
+main {
+    background: url(image\ 5.png) no-repeat center/cover;
+    height: 80vh;
+}
+
+.ewo {
+    height: 300px;
+    width: 600px;
+    background-color: #f4b400;
+    margin: auto;
+    /* overflow: hidden;
+    border: 1px solid transparent;
+    display: flex;
+    flex-direction: column; */
+    position: relative;
+    top: 800px;
+    right: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.slot {
+    color: black;
+    font-size: 130px;
+    text-align: center;
+}
+
+.eno {
+    height: 300px;
+    width: 600px;
+    background-color: black;
+    margin: auto;
+    /* overflow: hidden;
+    border: 1px solid transparent;
+    display: flex;
+    flex-direction: column; */
+    position: relative;
+    top: 504px;
+    left: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.plot {
+    color: white;
+    font-size: 130px;
+    text-align: center;
+}
+
+.yarim {
+    width: 300px;
+    height: 200px;
+
+    background: rgba(255, 255, 0, 0.2); /* sariq + shaffof */
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px); /* Safari uchun */
+
+    border-radius: 15px;
+    padding: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     height: 400px;
+    width: 4000px;
+    margin: auto;
+    position: relative;
+    top: 800px;
+    left: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-radius: 15px;
+      
+
+}
+
+.gofa {
+    margin: 0;
+    color: white;
+    font-size: 250px
+}
